@@ -1,12 +1,12 @@
 # Laurel for Kettu
 
-Botanical stone-and-olive light theme and cool slate-blue-and-pine dark theme for [Kettu](https://www.kettu.sh), ported from [samwei12/orca-laurel-theme](https://github.com/samwei12/orca-laurel-theme).
+High-contrast neutral canvas with Laurel botanical accents for [Kettu](https://www.kettu.sh), ported from [samwei12/orca-laurel-theme](https://github.com/samwei12/orca-laurel-theme).
 
 ## Included
 
 - **Light & Dark variants** (`kettuTheme: 2`, 117 color tokens per mode)
-  - **Laurel Light**: botanical stone surfaces (`#f4f6f2`, `#ecf0e8`, `#fbfcf9`) with olive accents (`#4d6e32`)
-  - **Laurel Dark**: cool slate surfaces (`#272c35`, `#1e242e`, `#232a34`) with evergreen accents (`#a0ca79`)
+  - **Laurel Light**: crisp neutral white reading surfaces (`#ffffff`, `#f6f7f6`, `#f5f5f7`) with olive accents (`#4d6e32`) and persimmon links (`#b84414`)
+  - **Laurel Dark**: deep neutral charcoal surfaces (`#141416`, `#0f1012`, `#1c1d20`) with evergreen accents (`#a0ca79`) and persimmon links (`#f98b5d`)
 - **Matched syntax highlighting**: bundled TextMate code themes in `assets/laurel-light-code.json` and `assets/laurel-dark-code.json`
 - **Terminal ANSI palette**: matched terminal foreground, background, cursor, selection, and 16 ANSI colors for both modes
 - **Preview image**: `assets/cover.png` (1600x1000 side-by-side preview card)

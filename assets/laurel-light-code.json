@@ -2,8 +2,8 @@
   "name": "Laurel Light",
   "type": "light",
   "colors": {
-    "editor.background": "#eef1eb",
-    "editor.foreground": "#2c342a"
+    "editor.background": "#f5f5f7",
+    "editor.foreground": "#1a1c1a"
   },
   "tokenColors": [
     {
@@ -14,7 +14,7 @@
         "punctuation.definition.comment"
       ],
       "settings": {
-        "foreground": "#667364",
+        "foreground": "#596359",
         "fontStyle": "italic"
       }
     },
@@ -55,7 +55,7 @@
         "meta.attribute-selector.scss"
       ],
       "settings": {
-        "foreground": "#467322"
+        "foreground": "#3a631a"
       }
     },
     {
@@ -120,7 +120,7 @@
         "variable.language"
       ],
       "settings": {
-        "foreground": "#b84a18"
+        "foreground": "#a84112"
       }
     },
     {
@@ -145,7 +145,7 @@
         "meta.type.annotation"
       ],
       "settings": {
-        "foreground": "#96650a"
+        "foreground": "#875907"
       }
     },
     {
@@ -212,7 +212,7 @@
         "punctuation.decorator"
       ],
       "settings": {
-        "foreground": "#96650a"
+        "foreground": "#875907"
       }
     },
     {
@@ -243,7 +243,7 @@
         "markup.italic"
       ],
       "settings": {
-        "foreground": "#b84a18",
+        "foreground": "#a84112",
         "fontStyle": "italic"
       }
     },
@@ -306,7 +306,7 @@
         "meta.diff.header"
       ],
       "settings": {
-        "foreground": "#96650a"
+        "foreground": "#875907"
       }
     },
     {

@@ -2,8 +2,8 @@
   "name": "Laurel Dark",
   "type": "dark",
   "colors": {
-    "editor.background": "#212c32",
-    "editor.foreground": "#dce3ea"
+    "editor.background": "#18191c",
+    "editor.foreground": "#eaecef"
   },
   "tokenColors": [
     {
@@ -14,7 +14,7 @@
         "punctuation.definition.comment"
       ],
       "settings": {
-        "foreground": "#7e96a3",
+        "foreground": "#848e98",
         "fontStyle": "italic"
       }
     },
