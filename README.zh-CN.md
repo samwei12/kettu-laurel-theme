@@ -4,7 +4,7 @@
 
 ## 包含内容
 
-- **浅色 / 深色双模式**（`kettuTheme: 2`，每个模式 117 个配色 Token）
+- **浅色 / 深色双模式**（`kettuTheme: 2`，每个模式 118 个配色 Token）
   - **Laurel Light**：纯净高对比中性白画布（`#ffffff`、`#f6f7f6`、`#f4f4f5`、`#f5f5f7`）搭配深墨文字（`#111311`、`#404540`、`#595e59`）、橄榄绿主色（`#4d6e32`）与柿橘外链（`#b84414`）
   - **Laurel Dark**：深邃中性炭黑画布（`#141416`、`#0f1012`、`#1c1d20`、`#222428`、`#18191c`）搭配高对比文字（`#f2f4f7`、`#adb3bc`、`#8d939e`）、常青松绿主色（`#a0ca79`）与柿橘外链（`#f98b5d`）
 - **配套代码高亮**：内置 TextMate 语法配色 `assets/laurel-light-code.json` 与 `assets/laurel-dark-code.json`

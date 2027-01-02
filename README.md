@@ -4,7 +4,7 @@ High-contrast neutral canvas with Laurel botanical accents for [Kettu](https://w
 
 ## Included
 
-- **Light & Dark variants** (`kettuTheme: 2`, 117 color tokens per mode)
+- **Light & Dark variants** (`kettuTheme: 2`, 118 color tokens per mode)
   - **Laurel Light**: crisp neutral white reading surfaces (`#ffffff`, `#f6f7f6`, `#f4f4f5`, `#f5f5f7`) with deep charcoal ink (`#111311`, `#404540`, `#595e59`), olive accents (`#4d6e32`), and persimmon links (`#b84414`)
   - **Laurel Dark**: deep neutral charcoal surfaces (`#141416`, `#0f1012`, `#1c1d20`, `#222428`, `#18191c`) with crisp ink (`#f2f4f7`, `#adb3bc`, `#8d939e`), evergreen accents (`#a0ca79`), and persimmon links (`#f98b5d`)
 - **Matched syntax highlighting**: bundled TextMate code themes in `assets/laurel-light-code.json` and `assets/laurel-dark-code.json`
