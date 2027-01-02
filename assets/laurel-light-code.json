@@ -14,7 +14,7 @@
         "punctuation.definition.comment"
       ],
       "settings": {
-        "foreground": "#596359",
+        "foreground": "#595e59",
         "fontStyle": "italic"
       }
     },

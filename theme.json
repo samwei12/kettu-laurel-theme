@@ -2,7 +2,7 @@
   "kettuTheme": 2,
   "name": "Laurel",
   "author": "samwei12",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "license": "MIT",
   "source": "https://github.com/samwei12/kettu-laurel-theme",
   "description": "High-contrast neutral canvas with Laurel botanical accents: crisp white-and-olive light and deep charcoal-and-pine dark theme, with matching syntax and terminal ANSI palettes.",
@@ -99,7 +99,7 @@
       "syntax-number": "#246796",
       "syntax-function": "#257082",
       "syntax-type": "#7b449e",
-      "syntax-comment": "#596359",
+      "syntax-comment": "#595e59",
       "button-secondary-bg": "#eef0ee",
       "button-secondary-fg": "#111311",
       "button-secondary-hover-bg": "#e4e8e3",
@@ -130,7 +130,7 @@
       "ansi-bright-blue": "#356bb8",
       "ansi-bright-magenta": "#8c4fb3",
       "ansi-bright-cyan": "#1d8064",
-      "ansi-bright-white": "#7a807a"
+      "ansi-bright-white": "#6c726c"
     },
     "code": "assets/laurel-light-code.json"
   },
@@ -221,7 +221,7 @@
       "syntax-number": "#89ddff",
       "syntax-function": "#89ddff",
       "syntax-type": "#c792ea",
-      "syntax-comment": "#848e98",
+      "syntax-comment": "#8d939e",
       "button-secondary-bg": "#26292f",
       "button-secondary-fg": "#f2f4f7",
       "button-secondary-hover-bg": "#2e3239",
